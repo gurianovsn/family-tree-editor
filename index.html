@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>Семейное древо</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body><header><span class="leaf" aria-hidden="true">🌿</span><div><h1>Семейное древо</h1><p>Семейная история по поколениям</p></div><button id="logout" hidden>Выйти</button></header>
+<main><p id="notice" role="status" hidden></p>
+<section id="gate" class="panel"><h2>Вход для семьи</h2><p>Древо доступно только добавленным родственникам.</p><form id="login"><label>Электронная почта<input name="email" type="email" autocomplete="username" required></label><label>Пароль<input name="password" type="password" autocomplete="current-password" required></label><button class="primary">Войти</button><button type="button" id="sendLink">Получить ссылку для входа</button></form><form id="setPassword" hidden><label>Новый пароль<input name="password" type="password" minlength="12" autocomplete="new-password" required></label><button class="primary">Сохранить пароль</button></form></section>
+<section id="workspace" hidden><div class="tools"><label class="search">Найти человека<input id="filter" type="search" placeholder="Имя или фамилия"></label><button id="toggle">Список людей</button><button id="add" hidden>Добавить человека</button><button id="review" hidden>Предложения семьи</button></div>
+<p id="hint" class="hint"></p><div id="results" hidden></div>
+<div id="viewport" tabindex="0" aria-label="Схема родства. Прокручивайте в обе стороны"><div id="board"></div></div></section>
+</main>
+<dialog id="detail"><div class="dialog-top"><h2 id="title"></h2><button id="close" type="button" aria-label="Закрыть">Закрыть</button></div><div id="body"></div></dialog>
+</body></html>
