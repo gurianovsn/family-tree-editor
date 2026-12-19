@@ -8,3 +8,43 @@
 @media(max-width:550px){.archive-nav{grid-template-columns:repeat(2,minmax(0,1fr))}.archive-heading{display:block}.archive-heading>button{width:100%;margin-top:.4rem}.link-row{grid-template-columns:minmax(0,1fr)}.link-row>button,dialog .form-actions button,dialog form>button{width:100%}.dialog-top{grid-template-columns:minmax(0,1fr)}.dialog-top button{justify-self:start;margin-bottom:.2rem}.archive-cover p{font-size:.95rem}.tools>button{flex:1 1 auto}}
 #stage{overflow:hidden}
 .photo-open{padding:0;border:0;display:block;width:100%;border-radius:.5rem;overflow:hidden}.photo-open img{display:block}.large-photo{display:block;width:100%;max-height:70vh;object-fit:contain;border-radius:.6rem;margin:.7rem auto}
+
+/* Compact phone layout; the branch is vertical, and only the map pans. */
+#workspace{max-width:86rem;margin-inline:auto}
+.tree-modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.45rem;margin:.65rem 0}
+.tree-modes button[aria-pressed=true]{background:#30574b;color:#fff;border-color:#30574b}
+.manage{min-width:0}.manage summary{margin:0;padding:.65rem;border:1px solid var(--line);background:var(--white);border-radius:.55rem}
+.manage>div{display:grid;gap:.45rem;padding:.45rem 0}
+.map-tools{display:flex;align-items:end;gap:.6rem;margin:.5rem 0}
+#viewport{min-height:0;max-height:70dvh;background:radial-gradient(#d8ceae 1px,transparent 1px) 0 0/16px 16px,#f6f1e4}
+.branch{max-width:44rem;margin:.5rem auto;border:1px solid var(--line);border-radius:1rem;background:var(--white);overflow:hidden}
+.branch-head{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:.8rem;background:#e6eddf;border-bottom:1px solid #d2dec9;color:#234b3e}
+.branch-head>div{min-width:0}.branch-head h3{margin:.18rem 0;font:700 1.25rem/1.2 Georgia,serif;overflow-wrap:anywhere}
+.branch-label{font-size:.63rem;letter-spacing:.11em;font-weight:750}
+.branch-back{margin:.45rem .65rem 0;background:none;border-color:transparent;color:#30574b;text-align:left}
+.branch-group{margin:.55rem .7rem .7rem;padding-left:.65rem;border-left:2px solid #d3ddcb}
+.branch-group h4{margin:.3rem 0;color:#4a6253;font-size:.88rem}
+.branch-person{display:flex;justify-content:space-between;align-items:center;gap:.5rem;width:100%;text-align:left;margin:.25rem 0;padding:.55rem .65rem;border-color:#dfdac5}
+.branch-empty{margin:.65rem}
+#detail{max-width:calc(100% - 1rem);max-height:calc(100dvh - 1.3rem);padding:0 .9rem .9rem;overflow:auto}
+#detail .dialog-top{position:sticky;top:0;z-index:1;grid-template-columns:minmax(0,1fr) auto;align-items:start;gap:.45rem;padding:.65rem 0;background:var(--white);border-bottom:1px solid var(--line)}
+#detail .dialog-top h2{font-family:Georgia,serif;line-height:1.15;align-self:center}
+#detail .dialog-top button{margin:0;min-height:44px;padding:.45rem .55rem}
+#detail .form-actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr));gap:.55rem}
+#detail .form-actions>button{display:block;width:100%;min-width:0;white-space:normal;overflow-wrap:anywhere;margin:0}
+#detail :is(input,textarea,select){min-width:0;max-width:100%;font-size:1rem}
+.person-form>label{margin-bottom:.6rem}
+.card-actions{padding-bottom:.55rem;border-bottom:1px solid var(--line)}
+@media(max-width:700px){
+ header{padding:.55rem .65rem}.leaf{font-size:1.3rem}header h1{font-size:1.4rem}header p{display:none}
+ main{padding:.55rem .6rem}
+ .archive-cover{padding:.75rem .85rem;margin-bottom:.6rem}.archive-cover h2{font-size:1.3rem;margin:.16rem 0}.archive-cover p{display:none}.archive-stats{font-size:.75rem;margin-top:.2rem}
+ .archive-nav{gap:.35rem;margin-bottom:.55rem}.archive-nav button{min-height:44px;padding:.32rem .22rem}
+ .tools{display:grid;grid-template-columns:minmax(0,1fr)}.search{max-width:none;width:100%;font-size:.9rem}
+ .manage{justify-self:start;width:min(100%,19rem)}.manage summary{font-size:.88rem;padding:.4rem .55rem}
+ .hint{font-size:.85rem;margin:.4rem 0}
+ #detail .dialog-top h2{font-size:1.25rem}
+ #detail .form-actions{grid-template-columns:minmax(0,1fr)}
+ .branch-head button{flex:none;padding:.4rem .5rem}
+}
+#detail #body :is(p,label,h3){overflow-wrap:anywhere}
