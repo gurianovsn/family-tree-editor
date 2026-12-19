@@ -178,3 +178,11 @@ main{padding-top:.55rem}
 .diagram-node.has-portrait{display:grid;grid-template-columns:34px minmax(0,1fr);gap:5px;text-align:left;padding:3px 5px}
 .diagram-node.has-portrait strong{font-size:11.5px}
 .node-portrait{width:34px;height:40px;object-fit:cover;object-position:50% 33%;border-radius:5px;border:1px solid #b8ac8b}
+
+.invite-owner{display:block;margin:0 0 .65rem auto;padding:.35rem .7rem;color:#2d5143;font-size:.87rem;background:#edf0e5;border-color:#c9cdb9}
+.invite-check{display:flex;align-items:center;gap:.5rem;min-height:44px;font-size:.92rem}
+.invite-check input{width:1.18rem;min-height:1.18rem;accent-color:var(--green)}
+.invite-status:empty{display:none}
+.invite-output:not(:empty){padding:.65rem;margin-top:.8rem;border:1px solid var(--line);border-radius:.65rem;background:#f3f4eb}
+.invite-output input{font-size:.88rem}
+.invite-login-actions{display:grid;gap:.65rem}
