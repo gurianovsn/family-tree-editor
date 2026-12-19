@@ -190,3 +190,10 @@ main{padding-top:.55rem}
  #treePanel .tools{grid-template-columns:minmax(0,1fr);gap:.5rem}
  #treePanel .search{width:100%;max-width:none}
 }
+
+.relation-context{margin:.1rem 0 .75rem;font-size:.9rem;color:#3c5847}
+.relation-preview{background:#edf2e7;border:1px solid #cfdbc8;border-radius:.68rem;margin:.35rem 0 .85rem;padding:.62rem .68rem}
+.relation-preview p{margin:0;line-height:1.35;font-size:.91rem}
+.relation-preview p+p{margin-top:.32rem}
+.relation-preview .relation-warning{margin-top:.58rem;color:#873d21}
+.relation-preview button{width:100%;margin-top:.55rem;font-size:.86rem}
