@@ -186,3 +186,10 @@ main{padding-top:.55rem}
 .invite-output:not(:empty){padding:.65rem;margin-top:.8rem;border:1px solid var(--line);border-radius:.65rem;background:#f3f4eb}
 .invite-output input{font-size:.88rem}
 .invite-login-actions{display:grid;gap:.65rem}
+
+.tree-tools-actions{display:flex;gap:.45rem;align-items:center;flex-wrap:wrap}
+.tree-tools-actions button{min-height:44px;font-size:.87rem}
+@media(max-width:700px){
+ .tree-tools-actions{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.48rem}
+ .tree-tools-actions button{min-width:0;overflow-wrap:anywhere}
+}
